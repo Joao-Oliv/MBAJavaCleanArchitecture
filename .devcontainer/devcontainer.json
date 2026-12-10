@@ -1,0 +1,31 @@
+{
+  "name": "Java 25 & Spring Boot Clean Architecture",
+  "image": "mcr.microsoft.com/devcontainers/java:25",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "25",
+      "installMaven": "true",
+      "installGradle": "false"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack",
+        "vscjava.vscode-maven",
+        "vmware.vscode-spring-boot",
+        "redhat.vscode-xml",
+        "gabrielbb.vscode-lombok"
+      ],
+      "settings": {
+        "java.jdt.ls.vmargs": "-XX:+UseParallelGC -Xmx2G -Xms256m",
+        "java.lombokSupport.enabled": true,
+        "java.configuration.updateBuildConfiguration": "automatic",
+        "maven.view": "hierarchical"
+      }
+    }
+  },
+  "forwardPorts": [8080],
+  "postCreateCommand": "mvn clean compile -DskipTests",
+  "remoteUser": "vscode"
+}
