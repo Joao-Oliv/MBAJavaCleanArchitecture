@@ -1,4 +1,4 @@
-package br.joaodorta.clean_architecture.domain.client;
+package com.cc.clean_architecture.domain.client;
 
 import java.util.Objects;
 import java.util.UUID;
@@ -29,7 +29,5 @@ public class ClientEntity {
     public void deactivate() {
         this.active = false;
     }
-
-
 
 }

@@ -1,4 +1,4 @@
-package br.joaodorta.clean_architecture.domain.client;
+package com.cc.clean_architecture.domain.client;
 
 import java.util.Objects;
 
